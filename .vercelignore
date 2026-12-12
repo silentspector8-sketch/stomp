@@ -1,0 +1,10 @@
+node_modules
+dist
+artifacts
+test-results
+playwright-report
+tests
+scripts
+.env*
+*.local
+*.tsbuildinfo

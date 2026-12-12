@@ -1,4 +1,3 @@
-# stomp
 # Stomp project portfolio
 
 An independently deployable website for **Stomp — AI Desktop Companion**, by **Mohammad Faizan**. Built with React, Vite, TypeScript, Tailwind CSS, Framer Motion, Lucide React, and HTML Canvas.
