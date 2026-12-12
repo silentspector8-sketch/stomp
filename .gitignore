@@ -1,9 +1,0 @@
-node_modules/
-dist/
-.vercel/
-test-results/
-playwright-report/
-.env*
-*.local
-artifacts/
-*.tsbuildinfo
